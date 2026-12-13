@@ -51,6 +51,7 @@ const CALCS = [
              ['t', 'Plate thickness T (mm)', 10], ['d', 'Bar diameter D (mm)', 40]],
     run: v => [['Plate mass', fmt(v.l * v.w * v.t * v.rho / 1e6, 3), 'kg'], ['Round bar mass', fmt(Math.PI / 4 * v.d ** 2 * v.l * v.rho / 1e6, 3), 'kg']] }
 ];
+CALCS.push(...(window.EXTRA_CALCS || []));
 
 function showCalc(c) {
   $$('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === c.id));
