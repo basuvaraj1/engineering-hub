@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAD &amp; Manufacturing Engineering Hub</title>
+<meta name="description" content="Engineering calculators, technical notes and quizzes for CAD and manufacturing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">CAD &amp; MFG Hub</a>
+  <nav aria-label="Main">
+    <a href="#calc">Calculators</a>
+    <a href="#notes">Notes</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+  <button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+</header>
+
+<main>
+  <section id="home" class="view">
+    <div class="dim" aria-hidden="true"><span>Design it. Cut it. Check it.</span></div>
+    <h1>Engineering tools for the shop floor and the sketch tree.</h1>
+    <p class="lead">Calculate speeds, fits and bends, look up quick notes, and test yourself. Everything runs in your browser.</p>
+    <div class="tiles">
+      <a href="#calc"><b>Calculators</b><span>Milling, turning, fits, bend allowance, stock mass</span></a>
+      <a href="#notes"><b>Technical notes</b><span>Searchable notes on GD&amp;T, machining and sheet metal</span></a>
+      <a href="#quiz"><b>Quiz</b><span>8 questions, instant explanations</span><em id="best"></em></a>
+    </div>
+  </section>
+
+  <section id="calc" class="view" hidden>
+    <h2>Calculators</h2>
+    <div id="tabs" class="tabs" role="tablist"></div>
+    <div id="calcBody" class="panel"></div>
+  </section>
+
+  <section id="notes" class="view" hidden>
+    <h2>Technical notes</h2>
+    <label class="search">Search notes <input id="q" type="search" placeholder="e.g. flatness, feed, K-factor"></label>
+    <div id="noteList"></div>
+  </section>
+
+  <section id="quiz" class="view" hidden>
+    <h2>Quiz</h2>
+    <div id="quizBody" class="panel"></div>
+  </section>
+</main>
+
+<footer class="title-block">
+  <div><small>Project</small>CAD &amp; Manufacturing Hub</div>
+  <div><small>Type</small>Static site</div>
+  <div><small>Note</small>Verify results against your shop standards and tooling data.</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
